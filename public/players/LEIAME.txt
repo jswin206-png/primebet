@@ -1,0 +1,6 @@
+Arte de demonstração do banner PRIME BET
+
+prime-arena.jpg: montagem alternativa de quatro atletas, gerada para a prévia. Proporção 21:9, com o grupo alinhado à direita.
+stadium.jpg: fundo do estádio em preto e dourado.
+
+A chamada e o símbolo Pix são elementos da interface em src/components/Hero.tsx, não estão gravados na foto.
